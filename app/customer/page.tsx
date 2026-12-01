@@ -40,7 +40,7 @@ export default function CustomerDashboard() {
     },
     {
       label: 'Active order',
-      value: activeOrder ? 1 : 0,
+      value: activeOrder ? 1 : 0, 
       icon: UtensilsCrossed,
     },
     {
@@ -49,6 +49,8 @@ export default function CustomerDashboard() {
       icon: CreditCard,
     },
   ]
+
+// ayam masak kicap, nasi lemak, teh tarik, roti canai, mee goreng, satay, laksa, char kway teow, cendol, rojak
 
   const [notifications] = useNotifications()
   const myNotifications = notifications.filter((n) => !n.read && (n.audience === 'both' || n.audience === 'customer'))
